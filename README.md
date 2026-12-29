@@ -47,7 +47,7 @@ python live.py                  # pick a game and watch live predictions
 
 ## Credits
 
-Live predictor (`train.py`, `live.py`, `review_viz.py`) by [PARTNER NAME]. BVAA metric, simulation, and integration by [YOUR NAME].
+
 
 ## License
 
